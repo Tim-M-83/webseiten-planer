@@ -5,6 +5,8 @@
 
 ---
 
+> **Hinweis:** Nutzen Sie unseren [interaktiven Webseiten-Planer](https://tim-m-83.github.io/webseiten-planer/) für eine erste, persönliche Kostenschätzung.
+
 ## 📋 Über dieses Tool
 
 Der **Webseiten-Planer** ist ein interaktives Browser-Tool, das Unternehmen Schritt für Schritt durch die Planung einer professionellen Firmenwebseite führt. Nach Beantwortung von 8 gezielten Fragen erhalten Nutzer einen **personalisierten Fahrplan** mit:
